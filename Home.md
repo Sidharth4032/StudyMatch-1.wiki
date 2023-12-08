@@ -3,3 +3,7 @@
 [[Why we need StudyMatch]]
 
 [[Planned Features]]
+
+[[Matching Algorithm]]
+
+
