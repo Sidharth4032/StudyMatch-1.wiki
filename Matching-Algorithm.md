@@ -2,7 +2,7 @@ At its core, the algorithm processes a student's profile and compares it against
 
 Pseudocode for Student Match Algorithm:
 
-// Function to find study matches for a student
+'''// Function to find study matches for a student
 function findStudyMatches(student) {
     // Retrieve student's profile information
     subjectsInterested = student.subjectsInterested
@@ -77,5 +77,5 @@ function compareSubjects(subjects1, subjects2) { /* ... */ }
 function compareSkillLevel(level1, level2) { /* ... */ }
 function compareStudyGoals(goals1, goals2) { /* ... */ }
 function compareAvailability(times1, times2) { /* ... */ }
-function compareStudyMode(mode1, mode2) { /* ... */ }
+function compareStudyMode(mode1, mode2) { /* ... */ }'''
 
