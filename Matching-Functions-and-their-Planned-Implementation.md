@@ -10,3 +10,11 @@ Function: **calculateMatchScore**
     Purpose: This function calculates the compatibility score between two student profiles. The score is derived based on various weighted criteria, ensuring a nuanced and comprehensive match.
     Technical Approach: The compatibility score is an aggregate of several factors - subjects of interest, skill levels, study goals, available times, and study mode preferences. Each of these factors is compared using dedicated helper functions, and their outputs are weighted according to predefined criteria importance (configurable and subject to fine-tuning based on empirical data)
 
+
+**Helper Functions:**
+    compareSubjects: Might use a set-based approach to find common subjects and assign a score based on the number of matches.
+    compareSkillLevel: Could implement a numeric difference calculation, where smaller differences yield higher scores.
+    compareStudyGoals: Utilizes string comparison or keyword matching to assess the alignment of study goals.
+    compareAvailability: Likely employs a time-slot comparison algorithm, where overlapping availability slots receive higher scores.
+    compareStudyMode: Simple binary comparison, returning a higher score for matching preferences.
+
