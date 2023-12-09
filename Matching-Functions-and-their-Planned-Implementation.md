@@ -11,10 +11,20 @@ Function: **calculateMatchScore**
     Technical Approach: The compatibility score is an aggregate of several factors - subjects of interest, skill levels, study goals, available times, and study mode preferences. Each of these factors is compared using dedicated helper functions, and their outputs are weighted according to predefined criteria importance (configurable and subject to fine-tuning based on empirical data)
 
 
-**Helper Functions:**
-    compareSubjects: Might use a set-based approach to find common subjects and assign a score based on the number of matches.
-    compareSkillLevel: Could implement a numeric difference calculation, where smaller differences yield higher scores.
-    compareStudyGoals: Utilizes string comparison or keyword matching to assess the alignment of study goals.
-    compareAvailability: Likely employs a time-slot comparison algorithm, where overlapping availability slots receive higher scores.
-    compareStudyMode: Simple binary comparison, returning a higher score for matching preferences.
+### Helper Functions
+
+**compareSubjects**
+- **Approach**: This one's like finding common ground. It takes a look at the subjects each student is into and uses a set-based approach to find matches. The more subjects they have in common, the higher the score. It's all about finding those shared interests.
+
+**compareSkillLevel**
+- **Mechanism**: Here, we play a numbers game. It's about how close or far apart students are in their skill levels. The closer they are, the better the match. It calculates the numeric difference between skill levels, so smaller gaps mean higher scores.
+
+**compareStudyGoals**
+- **Strategy**: This function digs into what students want to get out of their study sessions. It uses string comparison or keyword matching to see how well their study goals align. If they're shooting for the same stars, they score higher.
+
+**compareAvailability**
+- **Method**: It's all about timing with this one. It checks when students are free to hit the books and compares their available time slots. The more their schedules overlap, the higher the score. It's like syncing calendars for the perfect study date.
+
+**compareStudyMode**
+- **Technique**: This one's straightforward. It looks at how each student likes to study (like solo or group study) and does a binary comparison. If they match, bingo, the score goes up. It's about pairing up students who study in the same way.
 
